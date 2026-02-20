@@ -1,0 +1,26 @@
+# Binarios y carpetas de build
+build/
+taller_segmentacion/build/
+bin/
+*.o
+*.a
+*.so
+diagnostico_camara
+ejemplo_opencv
+test_camara_simple
+parte_a
+parte_b
+
+# Archivos de sistema y Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Archivos temporales y de diagnóstico
+taller_raw.txt
+video_prueba.mp4
+assets/captura_*.jpg
+
+# Editor
+.vscode/
+.idea/
